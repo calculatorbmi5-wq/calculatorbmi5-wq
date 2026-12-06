@@ -1,6 +1,6 @@
 # Hi, I'm Shahaab Mughal
 
-**Founder of [ToolJet Hub](https://tooljethub.com) — 100 free AI business & marketing calculators.**
+**Founder of [ToolJet Hub](https://tooljethub.com) — 200+ free AI business & marketing calculators.**
 
 ## What I'm building
 
